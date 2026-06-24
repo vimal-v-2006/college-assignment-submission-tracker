@@ -1,0 +1,54 @@
+--- PAGE 1 ---
+ 
+ 
+   NAAN MUDHALVAN ARTS INTERNSHIP PROGRAM 2026  
+Frontend Web Development using React  
+Project Submission Template 
+ 
+ 
+STUDENT NAME: 
+YEAR: 
+COLLEGE CODE: 
+COLLEGE NAME: 
+DEPARTMENT: 
+SEMESTER: 
+ROLL NO: 
+NMID: 
+DATE: 
+TITLE: 
+GITHUB LINK :  
+ 
+1.​ABSTRACT  
+(Provide a brief overview of your project in one paragraph.) 
+2.​PROBLEM STATEMENT  
+(Clearly describe the real-world problem or challenge that your project aims to solve.)   
+3.​OBJECTIVES 
+(List the specific goals you intended to achieve through the project.)  
+
+--- PAGE 2 ---
+ 
+4.​PROJECT SCOPE  
+(Describe what features are included in the application and any limitations or future 
+enhancements that are outside the current scope.)  
+5.​TECHNOLOGIES USED  
+(Mention all software tools, frameworks, libraries, and technologies used in the development of 
+the project.) 
+6.​APPLICATION FLOW  
+(Describe how the application works from the user's perspective. Explain the sequence of actions 
+performed by the user and how the system responds. This section should provide a clear 
+understanding of the workflow of the application.) 
+7.​KEY REACT CONCEPTS USED 
+(Explain the React concepts and features that were used while developing the project. Mention 
+how each concept helped in building the application functionality. ) 
+8.​EXPECTED OUTPUT 
+(Provide the final outcome of the project.Include screenshots of important pages and features.)  
+9.​CHALLENGES FACED  
+(Describe any difficulties or obstacles encountered during project development and explain how 
+they were resolved. ) 
+10.​LEARNING OUTCOMES  
+(Mention the technical skills, knowledge, and practical experience gained while developing the 
+project.) 
+11.​CONCLUSION  
+(Summarize the overall success of the project. Explain how the project solved the identified 
+problem and what was achieved through the implementation.)  
+ 
