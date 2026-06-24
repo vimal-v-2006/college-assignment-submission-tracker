@@ -1,6 +1,7 @@
 # Dependencies
 node_modules/
 project/assignment-submission-tracker/node_modules/
+.pdf-venv/
 
 # Build output
 dist/
